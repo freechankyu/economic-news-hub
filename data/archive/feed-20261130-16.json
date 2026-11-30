@@ -1,0 +1,379 @@
+{
+  "generated_at": "2026-11-30T16:31:27.852885",
+  "version": "1.0",
+  "total_items": 16,
+  "items": [
+    {
+      "id": "47f3c2b89609f330",
+      "title": "2026년 10월 산업활동동향",
+      "url": "https://mods.go.kr/board.es?mid=a10301050100&act=view&bid=216&list_no=448159",
+      "source": {
+        "domain": "kostat.go.kr",
+        "name": "통계청 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-11-30T07:46:00",
+      "collected_at": "2026-11-30T08:52:31.745394",
+      "category": "원자재",
+      "tags": [
+        "원자재"
+      ],
+      "country": "KR",
+      "summary": {
+        "auto": "□ (생산) 전산업 생산은 광공업(-3.6%)*, 서비스업(-1.6%)** 등에서 생산이 줄어 전월대비 2.1% 감소 \n\n    * 반도체, 자동차 등에서 감소\n   ** 도소매, 전문·과학·기술 등에서 감소\n\n□ (소비) 소매판매는 음식료품, 의복 등에서 판매가...",
+        "source": "□ (생산) 전산업 생산은 광공업(-3.6%)*, 서비스업(-1.6%)** 등에서 생산이 줄어 전월대비 2.1% 감소 \n\n    * 반도체, 자동차 등에서 감소\n   ** 도소매,"
+      },
+      "relevance_score": 70,
+      "is_trending": false
+    },
+    {
+      "id": "f4a715e13aa7b542",
+      "title": "지식재산 데이터, 국가데이터와 만나 새로운 가치를 만든다",
+      "url": "https://mods.go.kr/board.es?mid=a10301150000&act=view&bid=246&list_no=448109",
+      "source": {
+        "domain": "kostat.go.kr",
+        "name": "통계청 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-11-25T10:10:00",
+      "collected_at": "2026-11-30T16:31:17.130971",
+      "category": "정책",
+      "tags": [
+        "정책"
+      ],
+      "country": "KR",
+      "summary": {
+        "auto": "지식재산 데이터, 국가데이터와 만나 새로운 가치를 만든다!\n\n - 지재처·국가데이터처, 데이터 연계·활용 및 협력 강화를 위한 MOU 체결\n - 양 기관 공동으로 「지식재산 데이터 정책포럼」 개최, 데이터 기반 정책활용 모색\n\n국가데이터처(처장 안형준)와...",
+        "source": "지식재산 데이터, 국가데이터와 만나 새로운 가치를 만든다!\n\n - 지재처·국가데이터처, 데이터 연계·활용 및 협력 강화를 위한 MOU 체결\n - 양 기관 공동으로 「지식재산 데이터"
+      },
+      "relevance_score": 65,
+      "is_trending": false
+    },
+    {
+      "id": "688df92ee13a732c",
+      "title": "2026년 10월 국내인구이동통계",
+      "url": "https://mods.go.kr/board.es?mid=a10301020400&act=view&bid=205&list_no=448098",
+      "source": {
+        "domain": "kostat.go.kr",
+        "name": "통계청 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-11-24T16:32:00",
+      "collected_at": "2026-11-30T16:31:17.131041",
+      "category": "거시경제",
+      "tags": [
+        "거시경제"
+      ],
+      "country": "KR",
+      "summary": {
+        "auto": "2026년 10월 국내인구이동 결과\n\n□ 2026년 10월 중 이동자 수 45만 3천 명, 전년동월대비 2.6% 증가함.\n\n□ 10월 중 인구이동률(인구 1백 명당 이동자 수) 10.5%, 전년동월대비 0.3%p 증가함.\n\n□ 시도별 순이동(전입-전출)은...",
+        "source": "2026년 10월 국내인구이동 결과\n\n□ 2026년 10월 중 이동자 수 45만 3천 명, 전년동월대비 2.6% 증가함.\n\n□ 10월 중 인구이동률(인구 1백 명당 이동자 수) 1"
+      },
+      "relevance_score": 65,
+      "is_trending": false
+    },
+    {
+      "id": "52093f454fd05226",
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
+      "source": {
+        "domain": "www.ecb.europa.eu",
+        "name": "유럽중앙은행 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-11-27T15:00:00+01:00",
+      "collected_at": "2026-11-30T16:31:27.733222",
+      "category": "금리",
+      "tags": [
+        "금리"
+      ],
+      "country": "EU",
+      "summary": {
+        "auto": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+        "source": ""
+      },
+      "relevance_score": 65,
+      "is_trending": false
+    },
+    {
+      "id": "9f91174a0be70691",
+      "title": "Philip R. Lane: Climate change and monetary policy",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
+      "source": {
+        "domain": "www.ecb.europa.eu",
+        "name": "유럽중앙은행 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-11-23T15:30:00+01:00",
+      "collected_at": "2026-11-30T16:31:27.733294",
+      "category": "금리",
+      "tags": [
+        "금리"
+      ],
+      "country": "EU",
+      "summary": {
+        "auto": "Philip R. Lane: Climate change and monetary policy",
+        "source": ""
+      },
+      "relevance_score": 65,
+      "is_trending": false
+    },
+    {
+      "id": "ba3bfd42147907af",
+      "title": "2026년 3/4분기 가계동향조사 결과 보도자료",
+      "url": "https://mods.go.kr/board.es?mid=a10301040400&act=view&bid=214&list_no=448110",
+      "source": {
+        "domain": "kostat.go.kr",
+        "name": "통계청 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-11-25T11:09:00",
+      "collected_at": "2026-11-30T16:31:17.130797",
+      "category": "원자재",
+      "tags": [
+        "원자재"
+      ],
+      "country": "KR",
+      "summary": {
+        "auto": "□ (소득) 가구당 월평균 소득은 548만원으로 전년동분기대비 0.8% 증가 (실질소득 2.1% 감소)\n ○ 근로소득(3.6%) 증가, 사업소득(1.4%) 및 이전소득(8.5%) 감소\n\n□ (지출) 가계지출은 420만 4천원으로 전년동분기대비 5.1% 증가...",
+        "source": "□ (소득) 가구당 월평균 소득은 548만원으로 전년동분기대비 0.8% 증가 (실질소득 2.1% 감소)\n ○ 근로소득(3.6%) 증가, 사업소득(1.4%) 및 이전소득(8.5%) "
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "e7e8d0a76a50ec08",
+      "title": "국가데이터처, 「정부혁신 박람회」에서 인공지능 기반 업무·서비스 혁신 사례 소개",
+      "url": "https://mods.go.kr/board.es?mid=a10301150000&act=view&bid=246&list_no=448056",
+      "source": {
+        "domain": "kostat.go.kr",
+        "name": "통계청 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-11-23T09:15:00",
+      "collected_at": "2026-11-30T16:31:17.131106",
+      "category": "원자재",
+      "tags": [
+        "원자재"
+      ],
+      "country": "KR",
+      "summary": {
+        "auto": "국가데이터처(처장 안형준)는 11월 25일(수)부터 27일(금)까지 고양시 킨텍스에서 열리는 2026 대한민국 정부혁신 박람회에서 「국민과 소통하고 AI로 만들어가는 모두의 데이터!!」를 주제로 전시관을 운영한다.\n\n주요 전시 내용은 국가데이터처가 그동안 수행해 오던...",
+        "source": "국가데이터처(처장 안형준)는 11월 25일(수)부터 27일(금)까지 고양시 킨텍스에서 열리는 2026 대한민국 정부혁신 박람회에서 「국민과 소통하고 AI로 만들어가는 모두의 데이터"
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "4b9813abbbbcba46",
+      "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+      "source": {
+        "domain": "www.federalreserve.gov",
+        "name": "미국 연방준비제도 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-11-20T15:00:00+00:00",
+      "collected_at": "2026-11-30T16:31:24.412489",
+      "category": "기타",
+      "tags": [
+        "기타",
+        "연준"
+      ],
+      "country": "US",
+      "summary": {
+        "auto": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve...",
+        "source": "Federal Reserve Board releases results from survey of senior financial officers at banks about their"
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "c0c4ef66e0d9307c",
+      "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+      "source": {
+        "domain": "www.federalreserve.gov",
+        "name": "미국 연방준비제도 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-11-18T19:00:00+00:00",
+      "collected_at": "2026-11-30T16:31:24.412699",
+      "category": "기타",
+      "tags": [
+        "기타",
+        "연준"
+      ],
+      "country": "US",
+      "summary": {
+        "auto": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+        "source": "Minutes of the Federal Open Market Committee, October 27-28, 2026"
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "1ee6867cdbb6f3c3",
+      "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+      "source": {
+        "domain": "www.federalreserve.gov",
+        "name": "미국 연방준비제도 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-11-12T18:30:00+00:00",
+      "collected_at": "2026-11-30T16:31:24.412765",
+      "category": "기타",
+      "tags": [
+        "기타",
+        "연준"
+      ],
+      "country": "US",
+      "summary": {
+        "auto": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit...",
+        "source": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal"
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "87a784bdd6110f05",
+      "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+      "source": {
+        "domain": "www.federalreserve.gov",
+        "name": "미국 연방준비제도 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-11-12T17:45:00+00:00",
+      "collected_at": "2026-11-30T16:31:24.412816",
+      "category": "기타",
+      "tags": [
+        "기타",
+        "연준"
+      ],
+      "country": "US",
+      "summary": {
+        "auto": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+        "source": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 20"
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "f2e3018ce6bf1751",
+      "title": "Boris Vujčić: Interview with Kurier",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+      "source": {
+        "domain": "www.ecb.europa.eu",
+        "name": "유럽중앙은행 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-11-28T09:00:00+01:00",
+      "collected_at": "2026-11-30T16:31:27.733173",
+      "category": "기타",
+      "tags": [
+        "기타"
+      ],
+      "country": "EU",
+      "summary": {
+        "auto": "Boris Vujčić: Interview with Kurier",
+        "source": ""
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "6a89018ebd552bf5",
+      "title": "ECB Consumer Expectations Survey results – October 2026",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+      "source": {
+        "domain": "www.ecb.europa.eu",
+        "name": "유럽중앙은행 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-11-27T10:00:00+01:00",
+      "collected_at": "2026-11-30T16:31:27.733243",
+      "category": "기타",
+      "tags": [
+        "기타"
+      ],
+      "country": "EU",
+      "summary": {
+        "auto": "ECB Consumer Expectations Survey results – October 2026",
+        "source": ""
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "2a538393bceaa99b",
+      "title": "Card payments edge past cash in shops; euro area consumers want both",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
+      "source": {
+        "domain": "www.ecb.europa.eu",
+        "name": "유럽중앙은행 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-11-25T11:00:00+01:00",
+      "collected_at": "2026-11-30T16:31:27.733261",
+      "category": "기타",
+      "tags": [
+        "기타"
+      ],
+      "country": "EU",
+      "summary": {
+        "auto": "Card payments edge past cash in shops; euro area consumers want both",
+        "source": ""
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "58bc7856b7cca52e",
+      "title": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
+      "source": {
+        "domain": "www.ecb.europa.eu",
+        "name": "유럽중앙은행 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-11-24T12:00:00+01:00",
+      "collected_at": "2026-11-30T16:31:27.733279",
+      "category": "기타",
+      "tags": [
+        "기타"
+      ],
+      "country": "EU",
+      "summary": {
+        "auto": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
+        "source": ""
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "fcdf24928d9144fa",
+      "title": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+      "source": {
+        "domain": "www.ecb.europa.eu",
+        "name": "유럽중앙은행 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-11-23T11:00:00+01:00",
+      "collected_at": "2026-11-30T16:31:27.733308",
+      "category": "기타",
+      "tags": [
+        "기타"
+      ],
+      "country": "EU",
+      "summary": {
+        "auto": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
+        "source": ""
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    }
+  ]
+}

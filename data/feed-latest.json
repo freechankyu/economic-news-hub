@@ -1,8 +1,32 @@
 {
-  "generated_at": "2027-01-01T07:32:41.021788",
+  "generated_at": "2027-01-01T12:39:15.015045",
   "version": "1.0",
-  "total_items": 39,
+  "total_items": 28,
   "items": [
+    {
+      "id": "8c6856fab3cb5e6c",
+      "title": "카드뉴스 - 금융위원회",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE94bVRSMjJNekN1Mzlhc1cwZFgtb0w2bmlwSXNmV1R6SURjdWpNbnRrb0hIN0RuVDJzQ3dYUUR5YVJMd0pUUkY1YnhMVWU?oc=5",
+      "source": {
+        "domain": "www.fsc.go.kr",
+        "name": "금융위원회 보도자료",
+        "type": "public"
+      },
+      "published_at": "2027-01-01T00:19:21+00:00",
+      "collected_at": "2027-01-01T12:38:58.660131",
+      "category": "원자재",
+      "tags": [
+        "원자재",
+        "금융위"
+      ],
+      "country": "KR",
+      "summary": {
+        "auto": "카드뉴스",
+        "source": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE94bVRSMjJNekN1Mzlhc1cwZFgtb0w2bmlwSXNmV1"
+      },
+      "relevance_score": 70,
+      "is_trending": false
+    },
     {
       "id": "efd724697167b344",
       "title": "2026년 12월 및 연간 소비자물가동향",
@@ -28,63 +52,16 @@
       "is_trending": false
     },
     {
-      "id": "3e18d55702ece0a7",
-      "title": "2026년 11월 산업활동동향",
-      "url": "https://mods.go.kr/board.es?mid=a10301050100&act=view&bid=216&list_no=448740",
-      "source": {
-        "domain": "kostat.go.kr",
-        "name": "통계청 보도자료",
-        "type": "public"
-      },
-      "published_at": "2026-12-30T07:44:00",
-      "collected_at": "2026-12-30T12:20:58.052211",
-      "category": "원자재",
-      "tags": [
-        "원자재"
-      ],
-      "country": "KR",
-      "summary": {
-        "auto": "□ (생산) 전산업 생산은 광공업(-0.2%)*에서 생산이 줄었으나, 서비스업(1.0%)**에서 생산이 늘어 전월대비 0.6% 증가\n\n    * 반도체, 자동차 등에서 감소\n   ** 도소매, 운수·창고 등에서 증가\n\n□ (소비) 소매판매는 음식료품, 승용차 등에서...",
-        "source": "□ (생산) 전산업 생산은 광공업(-0.2%)*에서 생산이 줄었으나, 서비스업(1.0%)**에서 생산이 늘어 전월대비 0.6% 증가\n\n    * 반도체, 자동차 등에서 감소\n   "
-      },
-      "relevance_score": 70,
-      "is_trending": false
-    },
-    {
-      "id": "798a71ea9dab7ced",
-      "title": "한미 장기금리 동조화의 원인과 파급경로 | 경제분석(상세) | 주요조사연구 | 조사연구 - bok.or.kr",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTGJ0bFBucWJ2UndTMFZudDRuSU9GNXZIUmJHbFJZZUZaT2xPTVNIZDYwU2lGNHd3YXZNLVZOcHNmUGlJdXQza0ZyU3V6WXAtWjA3MVlUaWF3UExyeW1NS1lvRGV4Y3RJQlRlbVAwTjZST1RPYkNPQWFyaVdTV0pTRXl2eEU?oc=5",
-      "source": {
-        "domain": "www.bok.or.kr",
-        "name": "한국은행 보도자료",
-        "type": "public"
-      },
-      "published_at": "2026-12-31T03:30:43+00:00",
-      "collected_at": "2027-01-01T07:32:25.009951",
-      "category": "금리",
-      "tags": [
-        "금리",
-        "한국은행"
-      ],
-      "country": "KR",
-      "summary": {
-        "auto": "한미 장기금리 동조화의 원인과 파급경로 | 경제분석(상세) | 주요조사연구 | 조사연구 - bok.or.kr",
-        "source": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQTGJ0bFBucWJ2UndTMFZudDRuSU9GNXZIUmJHbF"
-      },
-      "relevance_score": 65,
-      "is_trending": false
-    },
-    {
-      "id": "2416adb9670d1315",
-      "title": "금융위 소관법규 - 법령정보 - 정책마당 - 금융위원회",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9GNFdrLWJBOXRCQWJicTN2WWIwU092VUVGNWMzT0h5U0RGallja01jN2NQUmdsX2x5MkNHRlhGNVI4VU92?oc=5",
+      "id": "f4c048dd2a128b9a",
+      "title": "금융정책 - 금융위원회",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9lNmYxQ2hJZG92YUZsZDBiMlFwYUcwTFVrVTJQTTNjSTU0TTRnZElSY3FWaXZuc25KTlRnbklOSGdtZVZqRFdHalBtSlA?oc=5",
       "source": {
         "domain": "www.fsc.go.kr",
         "name": "금융위원회 보도자료",
         "type": "public"
       },
-      "published_at": "2021-03-11T11:18:11+00:00",
-      "collected_at": "2027-01-01T07:32:25.473966",
+      "published_at": "2026-12-20T17:38:28+00:00",
+      "collected_at": "2027-01-01T12:38:58.659997",
       "category": "정책",
       "tags": [
         "정책",
@@ -92,233 +69,188 @@
       ],
       "country": "KR",
       "summary": {
-        "auto": "금융위 소관법규 - 법령정보 - 정책마당 &nb",
-        "source": "<a href=\"https://news.google.com/rss/articles/CBMiREFVX3lxTE9GNFdrLWJBOXRCQWJicTN2WWIwU092VUVGNWMzT0"
+        "auto": "금융정책",
+        "source": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE9lNmYxQ2hJZG92YUZsZDBiMlFwYUcwTFVrVTJQTT"
       },
       "relevance_score": 65,
       "is_trending": false
     },
     {
-      "id": "411da6c9ccfe51da",
-      "title": "2026년 3/4분기 실질 지역내총생산(GRDP)",
-      "url": "https://mods.go.kr/board.es?mid=a10301130300&act=view&bid=243&list_no=448695",
+      "id": "2df6fdaa24058a0d",
+      "title": "입법예고/규정변경예고 - 금융위원회",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeHMzOUZybzVUMFlVU0IwNDJpZ3I3d0kzdmhUVHpnaEF0MU1LZFZxTno1ei1sZTRVRklJVVM2YXBZQjdZQlZPWDZIXzNKSHFQektoNTRTRWxVVXMzc1l3NThZN3ZDV3hkS3IxcVg5eTlyWFMzV0g4YlNaY2UzVHBGTUtMeFRicWFrUDlsTGI2bWM5NnppYzg0c2o5bE5NS1F6eHNV?oc=5",
+      "source": {
+        "domain": "www.fsc.go.kr",
+        "name": "금융위원회 보도자료",
+        "type": "public"
+      },
+      "published_at": "2024-01-04T08:00:00+00:00",
+      "collected_at": "2027-01-01T12:38:58.660404",
+      "category": "정책",
+      "tags": [
+        "정책",
+        "금융위"
+      ],
+      "country": "KR",
+      "summary": {
+        "auto": "입법예고/규정변경예고 - 금융위원회",
+        "source": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQeHMzOUZybzVUMFlVU0IwNDJpZ3I3d0kzdmhUVH"
+      },
+      "relevance_score": 65,
+      "is_trending": false
+    },
+    {
+      "id": "4a67d683b224579b",
+      "title": "최근 경기순환기의 기준순환일 설정",
+      "url": "https://mods.go.kr/board.es?mid=a10301050100&act=view&bid=216&list_no=448737",
       "source": {
         "domain": "kostat.go.kr",
         "name": "통계청 보도자료",
         "type": "public"
       },
-      "published_at": "2026-12-27T19:22:00",
-      "collected_at": "2027-01-01T07:32:28.961495",
+      "published_at": "2026-12-30T06:16:00",
+      "collected_at": "2027-01-01T12:39:02.195278",
       "category": "거시경제",
       "tags": [
         "거시경제"
       ],
       "country": "KR",
       "summary": {
-        "auto": "2026년 3/4분기 실질 지역내총생산(GRDP)\n\n□ (시도) 충북, 경기 등 11개 시도의 지역내총생산은 전년동기대비 증가한 반면, 울산, 대전 등 5개 시도는 감소\n‧충북(17.6%) : 광업‧제조업(35.2%),기타(전기‧가스)(11.6%)\n‧경기(7.4%)...",
-        "source": "2026년 3/4분기 실질 지역내총생산(GRDP)\n\n□ (시도) 충북, 경기 등 11개 시도의 지역내총생산은 전년동기대비 증가한 반면, 울산, 대전 등 5개 시도는 감소\n‧충북(1"
+        "auto": "[최근 경기순환기의 기준순환일 설정]\n\n○ 제12순환기의 경기정점으로 2022년 9월을 잠정 설정\n\n※ 자세한 사항은 첨부한 보도자료를 참조하시기 바랍니다.",
+        "source": "[최근 경기순환기의 기준순환일 설정]\n\n○ 제12순환기의 경기정점으로 2022년 9월을 잠정 설정\n\n※ 자세한 사항은 첨부한 보도자료를 참조하시기 바랍니다."
       },
       "relevance_score": 65,
       "is_trending": false
     },
     {
-      "id": "8180dba282188de8",
-      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "id": "3bbc8e24ac684060",
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
       "source": {
         "domain": "www.federalreserve.gov",
         "name": "미국 연방준비제도 보도자료",
         "type": "public"
       },
-      "published_at": "2026-12-17T20:30:00+00:00",
-      "collected_at": "2027-01-01T07:32:36.738727",
-      "category": "정책",
-      "tags": [
-        "정책",
-        "연준"
-      ],
-      "country": "US",
-      "summary": {
-        "auto": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in...",
-        "source": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds acr"
-      },
-      "relevance_score": 65,
-      "is_trending": false
-    },
-    {
-      "id": "8855bc9babf29b29",
-      "title": "Federal Reserve issues FOMC statement",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "source": {
-        "domain": "www.federalreserve.gov",
-        "name": "미국 연방준비제도 보도자료",
-        "type": "public"
-      },
-      "published_at": "2026-12-09T19:00:00+00:00",
-      "collected_at": "2027-01-01T07:32:36.739073",
-      "category": "금리",
-      "tags": [
-        "금리",
-        "연준"
-      ],
-      "country": "US",
-      "summary": {
-        "auto": "Federal Reserve issues FOMC statement",
-        "source": "Federal Reserve issues FOMC statement"
-      },
-      "relevance_score": 65,
-      "is_trending": false
-    },
-    {
-      "id": "0d24312979791744",
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "source": {
-        "domain": "www.federalreserve.gov",
-        "name": "미국 연방준비제도 보도자료",
-        "type": "public"
-      },
-      "published_at": "2026-12-09T19:00:00+00:00",
-      "collected_at": "2027-01-01T07:32:36.739152",
-      "category": "금리",
-      "tags": [
-        "금리",
-        "연준"
-      ],
-      "country": "US",
-      "summary": {
-        "auto": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-        "source": "Federal Reserve Board and Federal Open Market Committee release economic projections from the Decemb"
-      },
-      "relevance_score": 65,
-      "is_trending": false
-    },
-    {
-      "id": "db2f9ecb793ed233",
-      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-      "source": {
-        "domain": "www.ecb.europa.eu",
-        "name": "유럽중앙은행 보도자료",
-        "type": "public"
-      },
-      "published_at": "2026-12-21T12:00:00+01:00",
-      "collected_at": "2027-01-01T07:32:40.724391",
+      "published_at": "2026-12-29T19:00:00+00:00",
+      "collected_at": "2027-01-01T12:39:10.466739",
       "category": "정책",
       "tags": [
         "정책"
       ],
-      "country": "EU",
+      "country": "US",
       "summary": {
-        "auto": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-        "source": ""
+        "auto": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+        "source": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations"
       },
       "relevance_score": 65,
       "is_trending": false
     },
     {
-      "id": "8c35ab384cf793a4",
-      "title": "Philip R. Lane: The December 2026 monetary policy decision",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
-      "source": {
-        "domain": "www.ecb.europa.eu",
-        "name": "유럽중앙은행 보도자료",
-        "type": "public"
-      },
-      "published_at": "2026-12-21T01:00:00+01:00",
-      "collected_at": "2027-01-01T07:32:40.724439",
-      "category": "금리",
-      "tags": [
-        "금리"
-      ],
-      "country": "EU",
-      "summary": {
-        "auto": "Philip R. Lane: The December 2026 monetary policy decision",
-        "source": ""
-      },
-      "relevance_score": 65,
-      "is_trending": false
-    },
-    {
-      "id": "b3c0dd7ff87b09e1",
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-      "source": {
-        "domain": "www.ecb.europa.eu",
-        "name": "유럽중앙은행 보도자료",
-        "type": "public"
-      },
-      "published_at": "2026-12-18T15:00:00+01:00",
-      "collected_at": "2027-01-01T07:32:40.724460",
-      "category": "금리",
-      "tags": [
-        "금리"
-      ],
-      "country": "EU",
-      "summary": {
-        "auto": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-        "source": ""
-      },
-      "relevance_score": 65,
-      "is_trending": false
-    },
-    {
-      "id": "15e8520af5cd8c4c",
-      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-      "source": {
-        "domain": "www.ecb.europa.eu",
-        "name": "유럽중앙은행 보도자료",
-        "type": "public"
-      },
-      "published_at": "2026-12-17T15:00:00+01:00",
-      "collected_at": "2027-01-01T07:32:40.724504",
-      "category": "금리",
-      "tags": [
-        "금리"
-      ],
-      "country": "EU",
-      "summary": {
-        "auto": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-        "source": ""
-      },
-      "relevance_score": 65,
-      "is_trending": false
-    },
-    {
-      "id": "1c186776980674c9",
-      "title": "Monetary policy decisions",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-      "source": {
-        "domain": "www.ecb.europa.eu",
-        "name": "유럽중앙은행 보도자료",
-        "type": "public"
-      },
-      "published_at": "2026-12-17T14:15:00+01:00",
-      "collected_at": "2027-01-01T07:32:40.724526",
-      "category": "금리",
-      "tags": [
-        "금리"
-      ],
-      "country": "EU",
-      "summary": {
-        "auto": "Monetary policy decisions",
-        "source": ""
-      },
-      "relevance_score": 65,
-      "is_trending": false
-    },
-    {
-      "id": "0b4a4aba5b838c30",
-      "title": "화폐박물관 20주년 - bok.or.kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxSzZtdmtsdjhFVWVhaWlKZEN5VWxoMk9pdTZGd3NMSlNLSGJrUV9QZlZOUmoxT1VCZklVRHJER1E2ak9ITElVZkZxWENwdVhHNHJv?oc=5",
+      "id": "47c1aeba19086be1",
+      "title": "한국은행 - bok.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5zV3U1N2RVQU5KMGdhZTRCa0VwalFUSjRDeGhUYUlmMThUN1NZZEt6UldHQ2VjdzdoQW9obzZBUTltTHFvM0E?oc=5",
       "source": {
         "domain": "www.bok.or.kr",
         "name": "한국은행 보도자료",
         "type": "public"
       },
-      "published_at": "2018-05-12T12:55:29+00:00",
-      "collected_at": "2027-01-01T07:32:25.009682",
+      "published_at": "2026-12-30T23:32:32+00:00",
+      "collected_at": "2027-01-01T12:38:58.168143",
+      "category": "원자재",
+      "tags": [
+        "원자재",
+        "한국은행"
+      ],
+      "country": "KR",
+      "summary": {
+        "auto": "한국은행",
+        "source": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE5zV3U1N2RVQU5KMGdhZTRCa0VwalFUSjRDeGhUYU"
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "89761f8d0a7a8d80",
+      "title": "한국은행 BANK OF KOREA - bok.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtZ3F2U093Vktrd1k0NUl2M01oak5BVC1FR0tITHV1MVFTQXZLVlIwVFR5Yl9FM1NKcUNiRF92b2pRRkZuR0ZBZ1ZRS3RDakNCeXow?oc=5",
+      "source": {
+        "domain": "www.bok.or.kr",
+        "name": "한국은행 보도자료",
+        "type": "public"
+      },
+      "published_at": "2018-05-14T03:30:58+00:00",
+      "collected_at": "2027-01-01T12:38:58.168459",
+      "category": "원자재",
+      "tags": [
+        "원자재",
+        "한국은행"
+      ],
+      "country": "KR",
+      "summary": {
+        "auto": "한국은행 BANK OF KO",
+        "source": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtZ3F2U093Vktrd1k0NUl2M01oak5BVC1FR0tITH"
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "cb25d7fb59e210f7",
+      "title": "ECOS - ECOS 통계",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5BOTVzdVd6enk2dndud1JwX2Q0bHRCMmF4R1NsTVBJNi1nYThUalJleVR4RC12TjVmYjBN?oc=5",
+      "source": {
+        "domain": "www.bok.or.kr",
+        "name": "한국은행 보도자료",
+        "type": "public"
+      },
+      "published_at": "2012-05-01T18:27:25+00:00",
+      "collected_at": "2027-01-01T12:38:58.168589",
+      "category": "기타",
+      "tags": [
+        "기타"
+      ],
+      "country": "KR",
+      "summary": {
+        "auto": "ECOS ECOS",
+        "source": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE5BOTVzdVd6enk2dndud1JwX2Q0bHRCMmF4R1NsTV"
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "c341c19ce625addf",
+      "title": "한국은행 Open API 서비스 - ECOS 통계",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE54ZUF6LW5GZHBHQ0czRkkxQ1R3aGhWRGUzaWVKTHdCYXpoeVhvMHYyMlphb3YwdDNEWmZHNHItUFo?oc=5",
+      "source": {
+        "domain": "www.bok.or.kr",
+        "name": "한국은행 보도자료",
+        "type": "public"
+      },
+      "published_at": "2022-09-11T07:34:21+00:00",
+      "collected_at": "2027-01-01T12:38:58.168774",
+      "category": "원자재",
+      "tags": [
+        "원자재",
+        "한국은행"
+      ],
+      "country": "KR",
+      "summary": {
+        "auto": "한국은행 Open API 서비스",
+        "source": "<a href=\"https://news.google.com/rss/articles/CBMiQEFVX3lxTE54ZUF6LW5GZHBHQ0czRkkxQ1R3aGhWRGUzaWVKTH"
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "f18096c3971430ba",
+      "title": "[제2023-29호] 지역간 인구이동과 지역경제 | BOK 이슈노트(상세) | 주요조사연구 | 조사연구 - bok.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ3Y4SDd4WUZjRXB3bUo2ZTlvc0hzLThZbWNOdFd3U0tFYWJURTJIZndpTEo3VzFBWFNlbHVaVFRFajdtY3VpSUJOdlFzWE53TERoQ0p2eW5zM0N4OE0wQnhYcmM0Qm1ZNUFCNDhPMGhtTWJzWURreGU3Z0Z6N3d4QVZHNkc?oc=5",
+      "source": {
+        "domain": "www.bok.or.kr",
+        "name": "한국은행 보도자료",
+        "type": "public"
+      },
+      "published_at": "2023-11-02T07:00:00+00:00",
+      "collected_at": "2027-01-01T12:38:58.168934",
       "category": "기타",
       "tags": [
         "기타",
@@ -326,23 +258,23 @@
       ],
       "country": "KR",
       "summary": {
-        "auto": "화폐박물관 20주년 &",
-        "source": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxSzZtdmtsdjhFVWVhaWlKZEN5VWxoMk9pdTZGd3"
+        "auto": "[제2023-29호] 지역간 인구이동과 지역경제 | BOK 이슈노트(상세) | 주요조사연구 | 조사연구 - bok.or.kr",
+        "source": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ3Y4SDd4WUZjRXB3bUo2ZTlvc0hzLThZbWNOdF"
       },
       "relevance_score": 50,
       "is_trending": false
     },
     {
-      "id": "885e0e08695cec34",
-      "title": "한국 1인당 지역내총생산의 추세 성장률 추정 | 경제분석(상세) | 주요조사연구 | 조사연구 - bok.or.kr",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNG8wM1MyblJYbW5pODV3U19FWjZva1dNcFNfYmRmOHBhYTFvUnhZZVlheFZIS2ZTUUotQXpESEdWZlNCQUtTQXNsSC1nb3JhdzI5a25FeThNNkU1TzJFVjNYNW1KSDU2OW56NnBRbXBtWVg4SUtfaWpxajdEUDc3Tm44Y18?oc=5",
+      "id": "bc302cbefc495004",
+      "title": "[조사연구] 2027년 일본경제 전망 및 주요 이슈 - bok.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMnFLYW5NbVNwTFdFcXEwcmZNVjl4aWpEOWtMeVRkZnFLV0RBcHhrRVFLWEJRUUJNTVlzNDdjakwwRkhSU2h3OWdUNmlyNnBzN1Nzb2hLdnFFaXl0Q2hxWEpuSC1jU25SSGJwbUUyMjdXcUdabmN4a29taWxFclNUX3E2Zi0?oc=5",
       "source": {
         "domain": "www.bok.or.kr",
         "name": "한국은행 보도자료",
         "type": "public"
       },
-      "published_at": "2026-12-31T03:22:43+00:00",
-      "collected_at": "2027-01-01T07:32:25.010051",
+      "published_at": "2026-12-31T06:43:46+00:00",
+      "collected_at": "2027-01-01T12:38:58.169014",
       "category": "기타",
       "tags": [
         "기타",
@@ -350,47 +282,120 @@
       ],
       "country": "KR",
       "summary": {
-        "auto": "한국 1인당 지역내총생산의 추세 성장률 추정 | 경제분석(상세) | 주요조사연구 | 조사연구 - bok.or.kr",
-        "source": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPNG8wM1MyblJYbW5pODV3U19FWjZva1dNcFNfYm"
+        "auto": "[조사연구] 2027년 일본경제 전망 및 주요 이슈 - bok.or.kr",
+        "source": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNMnFLYW5NbVNwTFdFcXEwcmZNVjl4aWpEOWtMeV"
       },
       "relevance_score": 50,
       "is_trending": false
     },
     {
-      "id": "c3fbefe482269198",
-      "title": "인구고령화에 따른 국가채무 조정의 세대별 후생 효과: 이행경로 분석 - bok.or.kr",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNW9hLVVVMzBLMEFXZ3JuY3dpbDRhUlVYTVJTd1M2N2Iyc1BxYkhBcVJqa1J2RFRWMFV4aHZqRGdNenlBRC1qaHFhV09NX3NqS050dDVyN2VLNmgyQndMNF9OU284Y2E1czBqVGNrVXpkOG1QcWUySlZWMk5YSVdYOUNHU3o?oc=5",
+      "id": "eec1667c3882e577",
+      "title": "[동향분석] 일본은행의 단기금리 정책 도입 이후 금융정상화 과정 및 특징 | 동경사무소(상세) | 국외사무소자료 | 조사연구 - bok.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa1Q2ZU1FdzYtQmJmM19HR0dpM0o4VHNCSGNvS09fNVVOOW82dGRkMnlZeXR0bUc5aHpnWEpGSlNFMF9XaEw3N2FSN0pfWW1KbzVpNkNWVTh1N1E5WWpicFZINTl5RE9RbENrQjBMSzB0SHZYdnQzM19vNjRBWXBKenhaVE8?oc=5",
       "source": {
         "domain": "www.bok.or.kr",
         "name": "한국은행 보도자료",
         "type": "public"
       },
-      "published_at": "2026-12-31T03:20:48+00:00",
-      "collected_at": "2027-01-01T07:32:25.010133",
-      "category": "기타",
+      "published_at": "2026-12-31T06:43:46+00:00",
+      "collected_at": "2027-01-01T12:38:58.169094",
+      "category": "원자재",
       "tags": [
-        "기타",
-        "한국은행"
+        "원자재",
+        "한국은행",
+        "금리"
       ],
       "country": "KR",
       "summary": {
-        "auto": "인구고령화에 따른 국가채무 조정의 세대별 후생 효과: 이행경로 분석 - bok.or.kr",
-        "source": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNNW9hLVVVMzBLMEFXZ3JuY3dpbDRhUlVYTVJTd1"
+        "auto": "[동향분석] 일본은행의 단기금리 정책 도입 이후 금융정상화 과정 및 특징 | 동경사무소(상세) | 국외사무소자료 | 조사연구 - bok.or.kr",
+        "source": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOa1Q2ZU1FdzYtQmJmM19HR0dpM0o4VHNCSGNvS0"
       },
       "relevance_score": 50,
       "is_trending": false
     },
     {
-      "id": "38e94f11bdb7b795",
-      "title": "알림마당 - 금융위원회",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBFdTFlVFZPNmhGWnRDVFZWQ3RaN3FqZGlZMGNjTXZvaHREVGV0S2pueUV5RV9kcVhMOE1pc0dnUEtEZlRnb1BscmtOTVM?oc=5",
+      "id": "fd772180b29fd2a4",
+      "title": "금융시장 주요지표(12.31) - bok.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2YybWgwdExoa0RJX2huVFFlcXRic0VGQ25yMHRsdWpZbnQtTWZtVHlhVl8tQUNXOWNqNWh0TjZlOXR2VmU1MzNvRkJZaHhleDdvZDNEZXByOUZRX19FLXNNYlhlcXo2aFVIaGl4THRERFh2Y2R6ZTgwNUprYUlXQTczWFg?oc=5",
+      "source": {
+        "domain": "www.bok.or.kr",
+        "name": "한국은행 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-12-31T08:02:03+00:00",
+      "collected_at": "2027-01-01T12:38:58.169168",
+      "category": "원자재",
+      "tags": [
+        "원자재",
+        "한국은행"
+      ],
+      "country": "KR",
+      "summary": {
+        "auto": "금융시장 주요지표(12.31) - bok.or.kr",
+        "source": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2YybWgwdExoa0RJX2huVFFlcXRic0VGQ25yMH"
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "dadd4143758057cf",
+      "title": "한국은행 화폐박물관 「2026년 동계 어린이 박물관 교실」개최 안내 - bok.or.kr",
+      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQcDRHTG9MakZqS01mRk9ZRDdQQW9ZS3NCR0k5MWtPZUpBV09mSnlGNEp3Sk1EZi1VVjkzeV9KWVpYNUo0VGNkVWNCQWotaHltSFREYUljeWkxSVQwWXE0VEdHWVR4NHR1SEJaRS1MVGlXUkltYnJ1LWFDejJKQUZxVENRVHBldzdpdnNiTVNzUi1TOFZrMmNCVDdfMkJ3YllVYURiSm1XZzV0WkYxaEg0Q0FpTHB4c0o0ZEhuai1BSU84b0tReUtaSmZjMWYteVNOZVU5dTAyVGVYbk5PX2t5T2pNbVNQQW5LN2VtYlBTN2I4T1FULVFEVnJ6bGxzS3dJRk5WUjdLXzhJR213WG5yQWI2Rno5ajBRaGFYQkFqWlpXVHBaeFdER0lPMW5ReW4yTTR4ZGdKWENOaXd5clo3cWI2NFdkNnBqeS0yYzRhcTdZVmlFSDdXdVdmeElRZjdZcVM5RXVB?oc=5",
+      "source": {
+        "domain": "www.bok.or.kr",
+        "name": "한국은행 보도자료",
+        "type": "public"
+      },
+      "published_at": "2025-12-17T08:00:00+00:00",
+      "collected_at": "2027-01-01T12:38:58.169280",
+      "category": "원자재",
+      "tags": [
+        "원자재",
+        "한국은행"
+      ],
+      "country": "KR",
+      "summary": {
+        "auto": "한국은행 화폐박물관 「2026년 동계 어린이 박물관 교실」개최 안내 - bok.or.kr",
+        "source": "<a href=\"https://news.google.com/rss/articles/CBMi5gJBVV95cUxQcDRHTG9MakZqS01mRk9ZRDdQQW9ZS3NCR0k5MW"
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "8277482cbfc6da62",
+      "title": "2027회계연도 금융위원회 소관 예산 9.6조원 수준 확정 - 금융위원회",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BX2xKUjNCQ3d1RUt1V21JZU9CUHRnQVc5M2V3a1FTM0ZJT1UtVDBVUWhxZmJaUU45VVMzUDBRcUlJakFwdVNfdzJEZHo?oc=5",
       "source": {
         "domain": "www.fsc.go.kr",
         "name": "금융위원회 보도자료",
         "type": "public"
       },
       "published_at": "2026-12-03T08:00:00+00:00",
-      "collected_at": "2027-01-01T07:32:25.473068",
+      "collected_at": "2027-01-01T12:38:58.659667",
+      "category": "원자재",
+      "tags": [
+        "원자재",
+        "금융위"
+      ],
+      "country": "KR",
+      "summary": {
+        "auto": "2027회계연도 금융위원회 소관 예산 9.6",
+        "source": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BX2xKUjNCQ3d1RUt1V21JZU9CUHRnQVc5M2V3a1"
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "785d1fdc823e0fea",
+      "title": "알림마당 - 금융위원회",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB3SXN0aEtJT1JyQ2pmcnZ3ZFlpWHNmd0c5X2dRVXotbEV3cVJ2cGQ5V3RBNU5DT2g0ZlJJVzZldkJOaGxYMFZRSXdpT1I?oc=5",
+      "source": {
+        "domain": "www.fsc.go.kr",
+        "name": "금융위원회 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-12-21T05:55:09+00:00",
+      "collected_at": "2027-01-01T12:38:58.659850",
       "category": "원자재",
       "tags": [
         "원자재",
@@ -399,70 +404,22 @@
       "country": "KR",
       "summary": {
         "auto": "알림마당",
-        "source": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFBFdTFlVFZPNmhGWnRDVFZWQ3RaN3FqZGlZMGNjTX"
+        "source": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFB3SXN0aEtJT1JyQ2pmcnZ3ZFlpWHNmd0c5X2dRVX"
       },
       "relevance_score": 50,
       "is_trending": false
     },
     {
-      "id": "dbe7585e083c380f",
-      "title": "금융위원회 - 금융위원회",
-      "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE1WQXZkdU1rVS1MOG4tQjdiVE5oWFgwX2ktaWtrc1RKbXl4eDNYSUNteEV5NV84V3h6MXc?oc=5",
-      "source": {
-        "domain": "www.fsc.go.kr",
-        "name": "금융위원회 보도자료",
-        "type": "public"
-      },
-      "published_at": "2016-01-06T08:27:22+00:00",
-      "collected_at": "2027-01-01T07:32:25.473350",
-      "category": "원자재",
-      "tags": [
-        "원자재",
-        "금융위"
-      ],
-      "country": "KR",
-      "summary": {
-        "auto": "금융위원회 금융위원회",
-        "source": "<a href=\"https://news.google.com/rss/articles/CBMiOkFVX3lxTE1WQXZkdU1rVS1MOG4tQjdiVE5oWFgwX2ktaWtrc1"
-      },
-      "relevance_score": 50,
-      "is_trending": false
-    },
-    {
-      "id": "8049b3553cf76076",
+      "id": "c1c1f97e0aac168f",
       "title": "알림마당 - 금융위원회",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zRi1vcGFwN3djZlA2NG5uMGJhWkdoOEF2dDh3SUhINy03Ul92aHcydEZjU2hSc1NrcHhXeFNwT3lvU0tPSUhvazJ3bkk?oc=5",
-      "source": {
-        "domain": "www.fsc.go.kr",
-        "name": "금융위원회 보도자료",
-        "type": "public"
-      },
-      "published_at": "2026-12-28T08:31:34+00:00",
-      "collected_at": "2027-01-01T07:32:25.473537",
-      "category": "원자재",
-      "tags": [
-        "원자재",
-        "금융위"
-      ],
-      "country": "KR",
-      "summary": {
-        "auto": "알림마당",
-        "source": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zRi1vcGFwN3djZlA2NG5uMGJhWkdoOEF2dDh3SU"
-      },
-      "relevance_score": 50,
-      "is_trending": false
-    },
-    {
-      "id": "a14846d88f4a2611",
-      "title": "알림마당 - 금융위원회",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9zTWc2SFFqblBMNWRubGt3ZlB4d0gzcGhOSHhEWG5aWVUyaWNGbE0zS2pFUnlEUFpIWTF6aDF3RjlRUE83a0F3X0l6Ulk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CZjQzSkxUNVBOVkJxSjQ3OXo5eGRJQmxkSkUtWWJYZm0ydUJDVzlRekZwcHRkelM5ZkQ3SUJuRldtTldFcHNTbXFJeGE?oc=5",
       "source": {
         "domain": "www.fsc.go.kr",
         "name": "금융위원회 보도자료",
         "type": "public"
       },
       "published_at": "2026-12-10T08:00:00+00:00",
-      "collected_at": "2027-01-01T07:32:25.473681",
+      "collected_at": "2027-01-01T12:38:58.660274",
       "category": "원자재",
       "tags": [
         "원자재",
@@ -471,231 +428,229 @@
       "country": "KR",
       "summary": {
         "auto": "알림마당",
-        "source": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE9zTWc2SFFqblBMNWRubGt3ZlB4d0gzcGhOSHhEWG"
+        "source": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CZjQzSkxUNVBOVkJxSjQ3OXo5eGRJQmxkSkUtWW"
       },
       "relevance_score": 50,
       "is_trending": false
     },
     {
-      "id": "bc547ccc5308e861",
-      "title": "보도설명자료 - 금융위원회",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1mbG5YSmxyTmhtSkR2YWVFMGlYTkpMcU04OVAtQmFEbDlQTjFfdTRLQm9aN29VLUpmc2daZzRGS3o2TEJiRlpMUFowZ3Y?oc=5",
+      "id": "ac1d876bd0a474c9",
+      "title": "시사경제용어사전 - 재정경제부 - 재정경제부",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TXzU1WTVjM2Q0S2NrWWVJNTBSLXJTa2J2eUxCYnhoeThSb202eTN6UF9TOERWZEVDUFhsbm5kdkR1WWRudzJLS3lQajVBQQ?oc=5",
       "source": {
-        "domain": "www.fsc.go.kr",
-        "name": "금융위원회 보도자료",
+        "domain": "www.moef.go.kr",
+        "name": "기획재정부 보도자료",
         "type": "public"
       },
-      "published_at": "2025-12-19T08:00:00+00:00",
-      "collected_at": "2027-01-01T07:32:25.473837",
+      "published_at": "2020-11-18T13:07:31+00:00",
+      "collected_at": "2027-01-01T12:38:59.085842",
+      "category": "기타",
+      "tags": [
+        "기타"
+      ],
+      "country": "KR",
+      "summary": {
+        "auto": "시사경제용어사전 - 재정경제부 &",
+        "source": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TXzU1WTVjM2Q0S2NrWWVJNTBSLXJTa2J2eUxCYn"
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "c27d82c3387f4a36",
+      "title": "개인투자용 국채 - 국채시장",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAteHhvUnB5MWlIUGptaUZha0FqLXpsQkZaOThIYTZUNGpvSzBReGNVVXA2YjN0OU01cXZBQzN0cHl3czVOLWFWYlZBa2JiX0FJOTJmVEs2WEg?oc=5",
+      "source": {
+        "domain": "www.moef.go.kr",
+        "name": "기획재정부 보도자료",
+        "type": "public"
+      },
+      "published_at": "2024-05-23T18:18:48+00:00",
+      "collected_at": "2027-01-01T12:38:59.086064",
+      "category": "기타",
+      "tags": [
+        "기타"
+      ],
+      "country": "KR",
+      "summary": {
+        "auto": "개인투자용 국채",
+        "source": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFAteHhvUnB5MWlIUGptaUZha0FqLXpsQkZaOThIYT"
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "b9696218ed9aecf0",
+      "title": "기관과의 업무연락을 위한 곳으로 일반인은 접속할 수 없습니다. - 업무연락포털시스템",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1rdUFUWGRvaWVFSV9hZzl2b0ZYZU9KRENxSjlRLUdZOTdwSE5lU3lLSHA1T2FSMXY5dnNkdA?oc=5",
+      "source": {
+        "domain": "www.moef.go.kr",
+        "name": "기획재정부 보도자료",
+        "type": "public"
+      },
+      "published_at": "2018-08-11T09:00:22+00:00",
+      "collected_at": "2027-01-01T12:38:59.086177",
       "category": "원자재",
       "tags": [
-        "원자재",
-        "금융위"
+        "원자재"
       ],
       "country": "KR",
       "summary": {
-        "auto": "보도설명자료",
-        "source": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE1mbG5YSmxyTmhtSkR2YWVFMGlYTkpMcU04OVAtQm"
+        "auto": "기관과의 업무연락을 위한 곳으로 일반인은 접속할 수 없습니다. &",
+        "source": "<a href=\"https://news.google.com/rss/articles/CBMiPEFVX3lxTE1rdUFUWGRvaWVFSV9hZzl2b0ZYZU9KRENxSjlRLU"
       },
       "relevance_score": 50,
       "is_trending": false
     },
     {
-      "id": "d4183cd0003e978c",
+      "id": "f34577f826e8a746",
       "title": "국채시장 - 국채시장",
-      "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE10M2x2UW9PazUzcGhSREVtYlJlWmFrcjNPOFphVk9kRGFUWXZpcVhGV3BJUW11VXRFZ0E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1udWdIbXdLZktnS1pva0ZXbGlXbVJhVDZrR2hCTk9aNmU2MXFNcVhMM3V1cDBGY3Zqci1lS3hNNE9XaHM?oc=5",
       "source": {
         "domain": "www.moef.go.kr",
         "name": "기획재정부 보도자료",
         "type": "public"
       },
-      "published_at": "2018-08-13T01:13:38+00:00",
-      "collected_at": "2027-01-01T07:32:25.921466",
+      "published_at": "2018-12-14T03:49:24+00:00",
+      "collected_at": "2027-01-01T12:38:59.086352",
       "category": "기타",
       "tags": [
         "기타"
       ],
       "country": "KR",
       "summary": {
-        "auto": "국채시장 국채시장</",
-        "source": "<a href=\"https://news.google.com/rss/articles/CBMiOkFVX3lxTE10M2x2UW9PazUzcGhSREVtYlJlWmFrcjNPOFphVk"
+        "auto": "국채시장",
+        "source": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1udWdIbXdLZktnS1pva0ZXbGlXbVJhVDZrR2hCTk"
       },
       "relevance_score": 50,
       "is_trending": false
     },
     {
-      "id": "1094df2b3ba29ecc",
-      "title": "Ministry of Economy and Finance Korea Treasury Bond - 국채시장",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE92X0VobzFtN01JRFBiZEdldXNhYzMyTklvMW10aDk1MU5VaHdHbWpoUGZxR1B1M1JyV3dDdWk2aExERG5nLWh1YjFn?oc=5",
-      "source": {
-        "domain": "www.moef.go.kr",
-        "name": "기획재정부 보도자료",
-        "type": "public"
-      },
-      "published_at": "2018-12-14T03:56:05+00:00",
-      "collected_at": "2027-01-01T07:32:25.921841",
-      "category": "기타",
-      "tags": [
-        "기타"
-      ],
-      "country": "KR",
-      "summary": {
-        "auto": "Ministry of Economy and Fin",
-        "source": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE92X0VobzFtN01JRFBiZEdldXNhYzMyTklvMW10aD"
-      },
-      "relevance_score": 50,
-      "is_trending": false
-    },
-    {
-      "id": "8a0bca071c43653e",
-      "title": "기획재정부 공식 홈페이지 - 재정경제부 - 재정경제부",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKM3JlWkMzT3ppaVRDaXN3MndIYnNvWldDQU1TNHZCZU81bUhaQTVqdU1zOFhmcnZhNGxtbnRKR0lGbVlZRmFQcW5tdm12Zw?oc=5",
-      "source": {
-        "domain": "www.moef.go.kr",
-        "name": "기획재정부 보도자료",
-        "type": "public"
-      },
-      "published_at": "2021-05-22T01:49:39+00:00",
-      "collected_at": "2027-01-01T07:32:25.921958",
-      "category": "기타",
-      "tags": [
-        "기타",
-        "기재부"
-      ],
-      "country": "KR",
-      "summary": {
-        "auto": "기획재정부 공식 홈페이지 - 재정경제부",
-        "source": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKM3JlWkMzT3ppaVRDaXN3MndIYnNvWldDQU1TNH"
-      },
-      "relevance_score": 50,
-      "is_trending": false
-    },
-    {
-      "id": "28a7ffc39cb67c04",
-      "title": "Ministry of Economy and Finance Korea Treasury Bond - 국채시장",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBNN1JQOHp6ZEVuRjFqamZ4R2tPaUhZWnhka2VmYklOdDFEbmtGTjFQNWtOZ2FUZmdlWm83bjdxM1NTV0p6MEE0aGNn?oc=5",
-      "source": {
-        "domain": "www.moef.go.kr",
-        "name": "기획재정부 보도자료",
-        "type": "public"
-      },
-      "published_at": "2018-12-14T03:53:54+00:00",
-      "collected_at": "2027-01-01T07:32:25.922063",
-      "category": "기타",
-      "tags": [
-        "기타"
-      ],
-      "country": "KR",
-      "summary": {
-        "auto": "Ministry of Economy and Fin",
-        "source": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTFBNN1JQOHp6ZEVuRjFqamZ4R2tPaUhZWnhka2VmYk"
-      },
-      "relevance_score": 50,
-      "is_trending": false
-    },
-    {
-      "id": "7172503e1ba4b699",
-      "title": "Korea Treasury Bonds, 2025 - 국채시장",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2TjlvVjlVcU53TkpNSmV3c0hyV2lVcEVzVkRnbDFpTE9DUVY1eEFDUVY3VXEtS24tb0RGck11N2YyLWVyOW53bTEzaHRtb2FrUFNlTQ?oc=5",
-      "source": {
-        "domain": "www.moef.go.kr",
-        "name": "기획재정부 보도자료",
-        "type": "public"
-      },
-      "published_at": "2018-12-14T03:57:38+00:00",
-      "collected_at": "2027-01-01T07:32:25.922160",
-      "category": "기타",
-      "tags": [
-        "기타"
-      ],
-      "country": "KR",
-      "summary": {
-        "auto": "Korea Treasur",
-        "source": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2TjlvVjlVcU53TkpNSmV3c0hyV2lVcEVzVkRnbD"
-      },
-      "relevance_score": 50,
-      "is_trending": false
-    },
-    {
-      "id": "028e71dc4ecb0d31",
-      "title": "발행시장 - 국채시장",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBod2pqSFJmeGpVazM1WTBmVElGT3pWV292X1FNeTRRZ2cxM05UUjVPcDFOTXdCMGZ3Qmt6RUtxQm1ZZEZJT0tkT05WaVY3ekE0SU5N?oc=5",
-      "source": {
-        "domain": "www.moef.go.kr",
-        "name": "기획재정부 보도자료",
-        "type": "public"
-      },
-      "published_at": "2018-12-14T03:50:53+00:00",
-      "collected_at": "2027-01-01T07:32:25.922256",
-      "category": "기타",
-      "tags": [
-        "기타"
-      ],
-      "country": "KR",
-      "summary": {
-        "auto": "발행시장 &",
-        "source": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBod2pqSFJmeGpVazM1WTBmVElGT3pWV292X1FNeT"
-      },
-      "relevance_score": 50,
-      "is_trending": false
-    },
-    {
-      "id": "2c89cc43c951032d",
-      "title": "Ministry of Economy and Finance Korea Treasury Bond - 국채시장",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2aXFHWGV3ZnhYNjVMYlVWRDViYVMtcThRV1V0bUNrZEVudkxnMS1EUzhIRmNFZVpiY2o3MnREa2diTUJXcnI4ZU5lNGY?oc=5",
-      "source": {
-        "domain": "www.moef.go.kr",
-        "name": "기획재정부 보도자료",
-        "type": "public"
-      },
-      "published_at": "2018-12-14T03:55:13+00:00",
-      "collected_at": "2027-01-01T07:32:25.922403",
-      "category": "기타",
-      "tags": [
-        "기타"
-      ],
-      "country": "KR",
-      "summary": {
-        "auto": "Ministry of Economy and",
-        "source": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2aXFHWGV3ZnhYNjVMYlVWRDViYVMtcThRV1V0bU"
-      },
-      "relevance_score": 50,
-      "is_trending": false
-    },
-    {
-      "id": "b1cf76c725a84806",
-      "title": "2025년 기준 경제총조사 결과(잠정)",
-      "url": "https://mods.go.kr/board.es?mid=a10301090600&act=view&bid=10920&list_no=448597",
+      "id": "3bdab5e77f9ac1ba",
+      "title": "「신규 통계등록부  구축 및 서비스 개시」보도자료",
+      "url": "https://mods.go.kr/board.es?mid=a10301150000&act=view&bid=246&list_no=448432",
       "source": {
         "domain": "kostat.go.kr",
         "name": "통계청 보도자료",
         "type": "public"
       },
-      "published_at": "2026-12-24T14:11:00",
-      "collected_at": "2027-01-01T07:32:28.961864",
+      "published_at": "2026-12-22T15:14:00",
+      "collected_at": "2027-01-01T12:39:02.195426",
+      "category": "부동산",
+      "tags": [
+        "부동산"
+      ],
+      "country": "KR",
+      "summary": {
+        "auto": "\"국가데이터처, '고령자, 사망자, 주택소유자 통계등록부 3종 신규 구축 및 서비스 개시\"\n\n국가데이터처는 인구구조의 급격한 변화, 자살예방, 부동산 등 사회적 요구에 선제적으로 대응하기 위해 「고령자통계등록부」, 「사망자통계등록부」, 「주택소유자통계등록부」 3종의...",
+        "source": "\"국가데이터처, '고령자, 사망자, 주택소유자 통계등록부 3종 신규 구축 및 서비스 개시\"\n\n국가데이터처는 인구구조의 급격한 변화, 자살예방, 부동산 등 사회적 요구에 선제적으로 "
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "7f38a41b27506bab",
+      "title": "&#x27;26년 3/4분기 『생활인구』 산정 결과",
+      "url": "https://mods.go.kr/board.es?mid=a10301150000&act=view&bid=246&list_no=448698",
+      "source": {
+        "domain": "kostat.go.kr",
+        "name": "통계청 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-12-28T10:20:00",
+      "collected_at": "2027-01-01T12:39:02.195511",
+      "category": "원자재",
+      "tags": [
+        "원자재"
+      ],
+      "country": "KR",
+      "summary": {
+        "auto": "'26년 3/4분기 『생활인구』 산정 결과 입니다.\n\n○ (내용요약)\n     ▷ (현황) 89개 인구감소지역 전체의 생활인구는 '26.7월 약 2,802명, 8월 약 3,252만명, 9월 약 3,169만명  \n         → 전년동월 대비 3개월 모두 7월은 약...",
+        "source": "'26년 3/4분기 『생활인구』 산정 결과 입니다.\n\n○ (내용요약)\n     ▷ (현황) 89개 인구감소지역 전체의 생활인구는 '26.7월 약 2,802명, 8월 약 3,252만"
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "4776bd1ab4db4d76",
+      "title": "2025년 지역소득(잠정)",
+      "url": "https://mods.go.kr/board.es?mid=a10301130300&act=view&bid=243&list_no=448694",
+      "source": {
+        "domain": "kostat.go.kr",
+        "name": "통계청 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-12-27T19:19:00",
+      "collected_at": "2027-01-01T12:39:02.195823",
+      "category": "원자재",
+      "tags": [
+        "원자재"
+      ],
+      "country": "KR",
+      "summary": {
+        "auto": "2025년 지역소득(잠정)\n\n□ (생산규모) 2025년 전국 지역내총생산(명목)은 2,680조원으로 전년대비 112조원(4.4%) 증가\n  ○ 경기(701조원), 서울, 충남 순으로 크게 나타났으며, 세종(18조원), 제주, 광주 순으로 작게 나타났음\n\n □ (실질...",
+        "source": "2025년 지역소득(잠정)\n\n□ (생산규모) 2025년 전국 지역내총생산(명목)은 2,680조원으로 전년대비 112조원(4.4%) 증가\n  ○ 경기(701조원), 서울, 충남 순으"
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "d59c8e79f274eecf",
+      "title": "한국데이터원 설립 본격화,  관계기관 실무협력 착수",
+      "url": "https://mods.go.kr/board.es?mid=a10301150000&act=view&bid=246&list_no=448696",
+      "source": {
+        "domain": "kostat.go.kr",
+        "name": "통계청 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-12-28T08:06:00",
+      "collected_at": "2027-01-01T12:39:02.195920",
       "category": "기타",
       "tags": [
         "기타"
       ],
       "country": "KR",
       "summary": {
-        "auto": "□ 전체 사업체 수 및 종사자 수 현황\n\n○ 2025년 전체 사업체 수는 638만개로 2020년(603만 2천개)에 비해 34만 8천개(5.8%) 증가 \n\n ○ 2025년 전체 종사자 수는 2,588만 6천명으로 2020년(2,481만 3천명)에 비해 107만...",
-        "source": "□ 전체 사업체 수 및 종사자 수 현황\n\n○ 2025년 전체 사업체 수는 638만개로 2020년(603만 2천개)에 비해 34만 8천개(5.8%) 증가 \n\n ○ 2025년 전체 종"
+        "auto": "한국데이터원 설립 본격화, 관계기관 실무협력 착수  \n- 한국통계정보원‧한국통계진흥원 통합을 위한 세부방안 수립 착수\n- 조직‧인력‧재정‧통합시스템 등 주요 분야별 검토체계 마련\n\n국가데이터처(처장 안형준)는 12월 28일(월) 한국통계정보원 및 한국통계진흥원...",
+        "source": "한국데이터원 설립 본격화, 관계기관 실무협력 착수  \n- 한국통계정보원‧한국통계진흥원 통합을 위한 세부방안 수립 착수\n- 조직‧인력‧재정‧통합시스템 등 주요 분야별 검토체계 마련\n"
       },
       "relevance_score": 50,
       "is_trending": false
     },
     {
-      "id": "8fae97a2f64f62a7",
-      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "id": "dab4ddf2f3ca4b36",
+      "title": "2025년 프랜차이즈(가맹점)통계 결과(잠정)",
+      "url": "https://mods.go.kr/board.es?mid=a10301120200&act=view&bid=240&list_no=448457",
+      "source": {
+        "domain": "kostat.go.kr",
+        "name": "통계청 보도자료",
+        "type": "public"
+      },
+      "published_at": "2026-12-23T15:47:00",
+      "collected_at": "2027-01-01T12:39:02.196000",
+      "category": "원자재",
+      "tags": [
+        "원자재"
+      ],
+      "country": "KR",
+      "summary": {
+        "auto": "2025년 프랜차이즈(가맹점)통계 결과(잠정) 보도자료 입니다. \n\n◇ 프랜차이즈 가맹점수는 35만 9천개로 전년 대비 3.3% 증가\n◇ 종사자수는 103만 8천명으로 7.1% 감소, 가맹점당 종사자수는 10.1% 감소\n◇ 매출액은 125조 1천억원으로 2.4%...",
+        "source": "2025년 프랜차이즈(가맹점)통계 결과(잠정) 보도자료 입니다. \n\n◇ 프랜차이즈 가맹점수는 35만 9천개로 전년 대비 3.3% 증가\n◇ 종사자수는 103만 8천명으로 7.1% 감"
+      },
+      "relevance_score": 50,
+      "is_trending": false
+    },
+    {
+      "id": "74775371bbd92ef7",
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
       "source": {
         "domain": "www.federalreserve.gov",
         "name": "미국 연방준비제도 보도자료",
         "type": "public"
       },
-      "published_at": "2026-12-30T19:00:00+00:00",
-      "collected_at": "2027-01-01T07:32:36.738571",
+      "published_at": "2026-12-21T21:00:00+00:00",
+      "collected_at": "2027-01-01T12:39:10.466889",
       "category": "기타",
       "tags": [
         "기타",
@@ -703,218 +658,8 @@
       ],
       "country": "US",
       "summary": {
-        "auto": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-        "source": "Minutes of the Federal Open Market Committee, December 8-9, 2026"
-      },
-      "relevance_score": 50,
-      "is_trending": false
-    },
-    {
-      "id": "1908d4b44d849fd5",
-      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-      "source": {
-        "domain": "www.federalreserve.gov",
-        "name": "미국 연방준비제도 보도자료",
-        "type": "public"
-      },
-      "published_at": "2026-12-17T16:00:00+00:00",
-      "collected_at": "2027-01-01T07:32:36.738802",
-      "category": "기타",
-      "tags": [
-        "기타",
-        "연준"
-      ],
-      "country": "US",
-      "summary": {
-        "auto": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-        "source": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank"
-      },
-      "relevance_score": 50,
-      "is_trending": false
-    },
-    {
-      "id": "716d09a45ee61345",
-      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-      "source": {
-        "domain": "www.federalreserve.gov",
-        "name": "미국 연방준비제도 보도자료",
-        "type": "public"
-      },
-      "published_at": "2026-12-17T16:00:00+00:00",
-      "collected_at": "2027-01-01T07:32:36.738876",
-      "category": "기타",
-      "tags": [
-        "기타",
-        "연준"
-      ],
-      "country": "US",
-      "summary": {
-        "auto": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-        "source": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. "
-      },
-      "relevance_score": 50,
-      "is_trending": false
-    },
-    {
-      "id": "0a82cc59f42bc87c",
-      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-      "source": {
-        "domain": "www.federalreserve.gov",
-        "name": "미국 연방준비제도 보도자료",
-        "type": "public"
-      },
-      "published_at": "2026-12-11T16:00:00+00:00",
-      "collected_at": "2027-01-01T07:32:36.738949",
-      "category": "기타",
-      "tags": [
-        "기타",
-        "연준"
-      ],
-      "country": "US",
-      "summary": {
-        "auto": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost...",
-        "source": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee "
-      },
-      "relevance_score": 50,
-      "is_trending": false
-    },
-    {
-      "id": "9ce4ebd9066d7f81",
-      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-      "source": {
-        "domain": "www.federalreserve.gov",
-        "name": "미국 연방준비제도 보도자료",
-        "type": "public"
-      },
-      "published_at": "2026-12-10T16:45:00+00:00",
-      "collected_at": "2027-01-01T07:32:36.739012",
-      "category": "기타",
-      "tags": [
-        "기타"
-      ],
-      "country": "US",
-      "summary": {
-        "auto": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-        "source": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength o"
-      },
-      "relevance_score": 50,
-      "is_trending": false
-    },
-    {
-      "id": "44e665a4bced6804",
-      "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-      "source": {
-        "domain": "www.ecb.europa.eu",
-        "name": "유럽중앙은행 보도자료",
-        "type": "public"
-      },
-      "published_at": "2026-12-24T08:00:00+01:00",
-      "collected_at": "2027-01-01T07:32:40.724341",
-      "category": "기타",
-      "tags": [
-        "기타"
-      ],
-      "country": "EU",
-      "summary": {
-        "auto": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-        "source": ""
-      },
-      "relevance_score": 50,
-      "is_trending": false
-    },
-    {
-      "id": "f5a2e9e44257ddfa",
-      "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
-      "source": {
-        "domain": "www.ecb.europa.eu",
-        "name": "유럽중앙은행 보도자료",
-        "type": "public"
-      },
-      "published_at": "2026-12-21T12:00:00+01:00",
-      "collected_at": "2027-01-01T07:32:40.724417",
-      "category": "기타",
-      "tags": [
-        "기타"
-      ],
-      "country": "EU",
-      "summary": {
-        "auto": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-        "source": ""
-      },
-      "relevance_score": 50,
-      "is_trending": false
-    },
-    {
-      "id": "1034956f8fa3a1d2",
-      "title": "ECB wage tracker at 2.7% in 2027",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-      "source": {
-        "domain": "www.ecb.europa.eu",
-        "name": "유럽중앙은행 보도자료",
-        "type": "public"
-      },
-      "published_at": "2026-12-18T10:00:00+01:00",
-      "collected_at": "2027-01-01T07:32:40.724479",
-      "category": "기타",
-      "tags": [
-        "기타"
-      ],
-      "country": "EU",
-      "summary": {
-        "auto": "ECB wage tracker at 2.7% in 2027",
-        "source": ""
-      },
-      "relevance_score": 50,
-      "is_trending": false
-    },
-    {
-      "id": "aca7c17a38d8de61",
-      "title": "ECB selects design for new euro banknotes",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-      "source": {
-        "domain": "www.ecb.europa.eu",
-        "name": "유럽중앙은행 보도자료",
-        "type": "public"
-      },
-      "published_at": "2026-12-14T17:40:00+01:00",
-      "collected_at": "2027-01-01T07:32:40.724545",
-      "category": "기타",
-      "tags": [
-        "기타"
-      ],
-      "country": "EU",
-      "summary": {
-        "auto": "ECB selects design for new euro banknotes",
-        "source": ""
-      },
-      "relevance_score": 50,
-      "is_trending": false
-    },
-    {
-      "id": "18002c828e01e2f4",
-      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-      "source": {
-        "domain": "www.ecb.europa.eu",
-        "name": "유럽중앙은행 보도자료",
-        "type": "public"
-      },
-      "published_at": "2026-12-14T16:00:00+01:00",
-      "collected_at": "2027-01-01T07:32:40.724565",
-      "category": "기타",
-      "tags": [
-        "기타"
-      ],
-      "country": "EU",
-      "summary": {
-        "auto": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-        "source": ""
+        "auto": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels...",
+        "source": "Federal Reserve Board announces that its additional capital requirement for the largest and most com"
       },
       "relevance_score": 50,
       "is_trending": false
